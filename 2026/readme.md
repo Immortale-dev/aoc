@@ -23,6 +23,7 @@ g++ -std=c++23 -o ./a.exe ./a.cpp -DPRINT
 * ✅**Day 1:** Simple _brute force_/_constructive_ problem :)
 * ✅**Day 2:** Simple _math_ problem ;)
 * ✅**Day 3:** Pretty nice problem of finding patterns, but _brute forced_ :']
+* ✅**Day 4:** First nice problem this year! _patter comparison optimisation_ problem ^v^
 
 
 ## License
