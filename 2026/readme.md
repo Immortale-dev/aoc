@@ -26,6 +26,7 @@ g++ -std=c++23 -o ./a.exe ./a.cpp -DPRINT
 * ✅**Day 4:** First nice problem this year! _patter comparison optimisation_ problem ^v^
 * ✅**Day 5:** Trivial _DP_ problem '_'
 * ✅**Day 6:** Great _graph travelsal_ problem! :-}
+* ✅**Day 7:** An awesome _linear albegra_ problem! ^_=
 
 
 ## License
