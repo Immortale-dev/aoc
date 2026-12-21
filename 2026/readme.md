@@ -29,6 +29,7 @@ g++ -std=c++23 -o ./a.exe ./a.cpp -DPRINT
 * ✅**Day 7:** An awesome _linear albegra_ problem! ^_=
 * ✅**Day 8:** Good _constructive optimisation_ problem! :P
 * ✅**Day 9:** Great _wave function collapse_ program! It is **brute forcy**, but optimized with rollback DSU :K
+* ✅**Day 10:** Amazing _path finding_ program! It requires `A*` algorithm for the second part O.O
 
 
 ## License
