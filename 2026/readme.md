@@ -31,6 +31,7 @@ g++ -std=c++23 -o ./a.exe ./a.cpp -DPRINT
 * ✅**Day 9:** Great _wave function collapse_ program! It is **brute forcy**, but optimized with rollback DSU :K
 * ✅**Day 10:** Amazing _path finding_ program! It requires `A*` algorithm for the second part O.O
 * ✅**Day 11:** Nice _range manupulation_ problem! The implementation feels really good };]
+* ✅**Day 12:** Awesome _path finding_ problem, feels like it can't be solved in a reasonable time, until you analyze the data ;}
 
 
 ## License
